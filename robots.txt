@@ -1,0 +1,21 @@
+# robots.txt para UNICRONOR
+# Guarda este archivo como "robots.txt" en la raíz de tu sitio
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.unicronor.com/sitemap.xml
+
+# Bloquear archivos sensibles
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+
+# Permitir acceso a recursos importantes
+Allow: /images/
+Allow: /styles.css
+Allow: /script.js
+
+# Crawl-delay para bots
+Crawl-delay: 1
